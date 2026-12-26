@@ -88,7 +88,7 @@
       const hit = JSON.parse(sessionStorage.getItem(key) || 'null');
       if (hit && Date.now() - hit.t < 30 * 60 * 1000) return hit;
     } catch (_) { /* storage unavailable */ }
-    const res = await fetch(`https://api.github.com/repos/TryingtobeingNikhil/${repo}`, { headers: { Accept: 'application/vnd.github+json' } });
+    const res = await fetch(`https://api.github.com/repos/RajGahoi/${repo}`, { headers: { Accept: 'application/vnd.github+json' } });
     if (!res.ok) throw new Error(String(res.status));
     const j = await res.json();
     const out = { stars: j.stargazers_count, forks: j.forks_count, t: Date.now() };

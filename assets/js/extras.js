@@ -367,7 +367,7 @@
       const hit = JSON.parse(sessionStorage.getItem(KEY) || 'null');
       if (hit && Date.now() - hit.t < 6 * 3600 * 1000) { draw(hit.d); return; }
     } catch (_) { /* storage unavailable */ }
-    fetch('https://github-contributions-api.jogruber.de/v4/TryingtobeingNikhil?y=last')
+    fetch('https://github-contributions-api.jogruber.de/v4/RajGahoi?y=last')
       .then(r => (r.ok ? r.json() : Promise.reject(r.status)))
       .then(d => { draw(d); try { sessionStorage.setItem(KEY, JSON.stringify({ t: Date.now(), d })); } catch (_) {} })
       .catch(() => { /* leave the block hidden */ });

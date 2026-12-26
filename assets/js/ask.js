@@ -23,10 +23,11 @@
     [['valkey', 'redis', 'caching', 'sharding', 'slot', 'slots'], ['cluster', 'heatmap', 'valkey', 'crc16']],
     [['rust', 'glide', 'options', 'wire', 'parser', 'binary'], ['rust', 'glide', 'infosection', 'buffer']],
     [['expensify', 'mobile', 'react-native', 'frontend', 'bounty'], ['expensify', 'focus', 'carousel']],
-    [['skills', 'stack', 'languages', 'tools', 'tech'], ['rust', 'typescript', 'c++', 'python', 'react', 'valkey']],
+    [['skills', 'stack', 'languages', 'tools', 'tech'], ['rust', 'typescript', 'c++', 'python', 'react', 'valkey', 'uvicorn', 'fastapi', 'sqlite', 'pydantic']],
     [['location', 'city', 'based', 'timezone', 'ist'], ['gr. noida', 'greater noida', 'ncr', 'remote', 'ist']],
-    [['leetcode', 'cp', 'dsa', 'competitive', 'ranking'], ['leetcode', 'algorithmic', 'dsa']],
-    [['degree', 'college', 'education', 'university'], ['engineering', 'systems', 'computer']],
+    [['leetcode', 'cp', 'dsa', 'competitive', 'ranking'], ['leetcode', 'algorithmic', 'dsa', '265']],
+    [['degree', 'college', 'education', 'university', 'btech'], ['engineering', 'systems', 'computer', 'kccitm', '2028']],
+    [['resume', 'cv', 'pdf', 'download', 'intern', 'internship'], ['resume', 'pdf', 'internship', 'merged']],
   ];
 
   const stem = w => w.length > 4 ? w.replace(/(ing|ers|er|ed|es|s)$/, '') : w;
@@ -60,6 +61,7 @@
 
     // Build docs from page sections
     add($('.hero__title'), txt($('.hero__title')), 'Hero Title');
+    add($('.info'), txt($('.info')), 'Profile & Resume');
     $$('#about p').forEach(p => add(p, txt(p), 'About'));
     $$('#experience .role, #experience article').forEach(r => add(r, txt(r), 'Experience'));
     $$('.feature').forEach(f => {
